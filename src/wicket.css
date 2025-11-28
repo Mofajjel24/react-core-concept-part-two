@@ -1,0 +1,91 @@
+.batsman-container {
+  text-align: center;
+  margin-top: 20px;
+  font-family: Arial;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  font-size: 16px;
+}
+
+.out-btn {
+  background: red;
+  color: white;
+}
+
+.pitch {
+  position: relative;
+  margin: 50px auto;
+  width: 300px;
+  height: 200px;
+  border-top: 3px solid green;
+}
+
+.ball {
+  width: 25px;
+  height: 25px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  left: -40px;
+  top: 130px;
+  transform: translateX(0);
+}
+
+.ball-animate {
+  animation: ballMove 0.4s linear forwards;
+}
+
+@keyframes ballMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(260px);
+  }
+}
+
+.stumps {
+  display: flex;
+  gap: 8px;
+  position: absolute;
+  top: 120px;
+  left: 250px;
+  transition: transform 0.3s;
+}
+
+.stump {
+  width: 6px;
+  height: 60px;
+  background: burlywood;
+  border: 1px solid #8a5a20;
+}
+
+.stumps-break {
+  transform: rotate(10deg) translateY(10px);
+}
+
+.flash {
+  position: absolute;
+  top: 110px;
+  left: 230px;
+  width: 60px;
+  height: 60px;
+  background: yellow;
+  opacity: 0.7;
+  border-radius: 50%;
+  animation: flashAnim 0.3s ease-out;
+}
+
+@keyframes flashAnim {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
